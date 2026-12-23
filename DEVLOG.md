@@ -6,7 +6,7 @@ The LLM Cost Optimizer was built as a custom Next.js and TypeScript application.
 
 ## Development timeline
 
-The assignment was released on 2026-12-21. The repository was initialized and implemented on 2026-12-24. The current repository history contains one distinct commit date because the project was developed in one focused build session. The assignment's six-day build-log format is preserved in `BUILD_LOG.md`, with honest zero-hour entries for the days before work began.
+The assignment was released on 2026-12-21. The actual development session started at 4:00 PM on 2026-12-23 and finished at 1:00 AM on 2026-12-24, with one hour taken for eating. The project therefore has eight active development hours across an overnight session. The repository history contains commits only on 2026-12-24; commit timestamps are not manipulated to represent the earlier portion of the session.
 
 ## CI status
 

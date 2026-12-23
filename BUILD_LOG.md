@@ -1,43 +1,38 @@
 # Build log
 
-## Day 1 — 2026-12-21
+## 21 December 2026 — Assignment Received
 **Hours worked:** 0
-**Shipped today:** No implementation work performed; the assignment was received, but the project build had not started.
-**Learned:** The assignment requires six dated entries and a Git history spanning at least five days.
-**Stuck on:** No implementation work started.
-**Tomorrow:** Begin with the Next.js scaffold and core types.
+**Shipped today:** The Credex assignment notification was received and reviewed. The project brief, deliverables, timeline, and submission requirements were understood.
+**Learned:** The assignment requires a complete web application, a deterministic cost engine, a validated AI intake feature, public report sharing, a real backend, deployment, tests, CI, and a set of required Markdown documents.
+**Stuck on:** No development work was started.
+**Tomorrow:** Review the existing workspace and plan the project structure.
 
-## Day 2 — 2026-12-22
+## 22 December 2026 — No Development
 **Hours worked:** 0
-**Shipped today:** No work performed.
-**Learned:** A single-shot scaffold would not satisfy the discipline requirement.
-**Stuck on:** No implementation work started.
-**Tomorrow:** Build the deterministic cost engine.
+**Shipped today:** No development activity was performed.
+**Learned:** No implementation or architecture decisions were made on this date.
+**Stuck on:** Nothing; this was a non-development day.
+**Tomorrow:** Begin the development session when work starts.
 
-## Day 3 — 2026-12-23
-**Hours worked:** 0
-**Shipped today:** No work performed.
-**Learned:** The cost engine needs explicit lever order and non-overlapping shares.
-**Stuck on:** No implementation work started.
-**Tomorrow:** Start the project.
+## 23 December 2026 — Development Started
+**Hours worked:** 8 active hours across the combined overnight session; the exact split between 23 and 24 December is not established.
+**Shipped today:** Development started at 4:00 PM. The Next.js/TypeScript project structure, application architecture, dependencies, workload form, and initial feature implementation were developed as part of the overnight session.
+**Learned:** The cost engine should remain deterministic, while AI should be limited to structured workload extraction. The manual form also needed to remain usable when AI intake failed.
+**Stuck on:** Framework configuration and server-side integration details required verification before the implementation could be finalized.
+**Tomorrow:** Continue the same development session after midnight and complete the remaining implementation, testing, debugging, and documentation.
 
-## Day 4 — 2026-12-24
-**Hours worked:** 8
-**Shipped today:** Scaffolded the Next.js app, implemented the deterministic cost engine, AI intake endpoint, Neon/Resend integration, public report URL, OG image, tests, CI, and required engineering docs.
-**Learned:** Next.js 16 cache components conflict with route segment runtime config; disabling cache components was the correct project-level choice.
-**Stuck on:** Neon's query API requires `.query()` for dynamic SQL strings, which TypeScript caught.
-**Tomorrow:** Complete submission checks and prepare the public repository.
+## 24 December 2026 — Development Completed
+**Hours worked:** Included in the 8-hour combined overnight session; no separate hour split is claimed.
+**Shipped today:** Development continued after midnight and finished at 1:00 AM. The remaining frontend and backend implementation, AI intake, deterministic cost optimization engine, results dashboard, testing, debugging, and technical documentation were completed.
+**Learned:** Schema validation, explicit lever order, non-overlapping savings shares, server-only environment variables, and clear fallback behavior are necessary for a reliable product.
+**Stuck on:** Some integration and configuration issues required local verification, type checking, tests, and a production build before completion.
+**Tomorrow:** Submission preparation and final repository verification.
 
-## Day 5 — 2026-12-25
-**Hours worked:** 0
-**Shipped today:** Not yet occurred as of 2026-12-24.
-**Learned:** This entry will be updated when the day is complete.
-**Stuck on:** Nothing yet.
-**Tomorrow:** Continue submission verification.
+## Deployment — 24 December 2026
+**Hours worked:** Separate from the 8-hour development session.
+**Shipped today:** The application was deployed to Vercel. The deployment was verified as ready on the Vercel platform.
+**Learned:** Vercel deployment and GitHub repository integration require separate configuration checks.
+**Stuck on:** No unresolved deployment issue is recorded after the verified deployment.
+**Tomorrow:** Keep the public URL and repository information available for submission.
 
-## Day 6 — 2026-12-26
-**Hours worked:** 0
-**Shipped today:** Not yet occurred as of 2026-12-24.
-**Learned:** This entry will be updated when the day is complete.
-**Stuck on:** Nothing yet.
-**Tomorrow:** Final submission check before the 2026-12-27 deadline.
+**Verified deployment URL:** https://llm-cost-optimizer-beta-flame.vercel.app
