@@ -22,7 +22,7 @@
 **Tomorrow:** Start the project.
 
 ## Day 4 — 2026-12-24
-**Hours worked:** 0
+**Hours worked:** 8
 **Shipped today:** Scaffolded the Next.js app, implemented the deterministic cost engine, AI intake endpoint, Neon/Resend integration, public report URL, OG image, tests, CI, and required engineering docs.
 **Learned:** Next.js 16 cache components conflict with route segment runtime config; disabling cache components was the correct project-level choice.
 **Stuck on:** Neon's query API requires `.query()` for dynamic SQL strings, which TypeScript caught.
