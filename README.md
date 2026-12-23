@@ -26,7 +26,7 @@ Copy `.env.example` to `.env.local`. `DATABASE_URL` enables Neon storage, `OPENA
 
 ## Deploy
 
-The project is deployed on Vercel at https://llm-cost-optimizer-beta-flame.vercel.app.
+The project is deployed on Vercel at https://llm-cost-optimizer-dedicated.vercel.app.
 
 ## Decisions
 
